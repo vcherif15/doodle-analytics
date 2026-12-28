@@ -26,3 +26,11 @@ X_BEARER_TOKEN, REDDIT_ACCESS_TOKEN. Collectors upgrade automatically.
 ## Rust path
 Same architecture ports 1:1 to Rust: reqwest collectors, rusqlite, axum server.
 Python first because it runs today with zero install. Port when it earns it.
+
+## Hosting, free, no Vercel
+GitHub Pages serves docs/. Enable once: repo Settings, Pages, Deploy from a branch,
+main, /docs. Dashboard: https://vcherif15.github.io/doodle-analytics/
+
+Hourly auto collect: add .github/workflows/collect.yml from WORKFLOW.md in this repo
+(GitHub blocks apps from pushing workflow files, owner adds it once). Errors show in
+the Actions tab, Muse reads and fixes them.
