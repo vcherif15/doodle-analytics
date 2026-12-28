@@ -1,0 +1,191 @@
+{
+ "latest": [
+  {
+   "platform": "youtube",
+   "title": "Fidel Castro in 60 Seconds",
+   "status": "ok",
+   "views": 1,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "public-page"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Fidel Castro in 60 seconds",
+   "status": "ok",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "source": "public-page"
+  },
+  {
+   "platform": "instagram",
+   "title": "Fidel Castro in 60 seconds",
+   "status": "blocked",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "instagram needs META_ACCESS_TOKEN from your Meta app, or Muse connector import"
+  },
+  {
+   "platform": "facebook",
+   "title": "Fidel Castro in 60 seconds",
+   "status": "blocked",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "facebook needs META_ACCESS_TOKEN from your Meta app, or Muse connector import"
+  },
+  {
+   "platform": "x",
+   "title": "Opus 5.6 cloned Anthropic style",
+   "status": "blocked",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "X needs X_BEARER_TOKEN, pay per use about $0.001 per own post read"
+  },
+  {
+   "platform": "reddit",
+   "title": "r/ClaudeAI Castro",
+   "status": "blocked",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "HTTP Error 403: Blocked"
+  },
+  {
+   "platform": "reddit",
+   "title": "r/generativeAI Castro",
+   "status": "blocked",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "HTTP Error 403: Blocked"
+  },
+  {
+   "platform": "reddit",
+   "title": "r/MotionDesign Castro",
+   "status": "blocked",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "HTTP Error 403: Blocked"
+  },
+  {
+   "platform": "reddit",
+   "title": "r/creativecoding Castro",
+   "status": "blocked",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "source": "HTTP Error 403: Blocked"
+  }
+ ],
+ "history": [
+  {
+   "ts": "2026-12-28T15:32:09.433365+00:00",
+   "results": [
+    {
+     "platform": "youtube",
+     "title": "Fidel Castro in 60 Seconds",
+     "status": "ok",
+     "views": 1,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "public-page"
+    },
+    {
+     "platform": "tiktok",
+     "title": "Fidel Castro in 60 seconds",
+     "status": "ok",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "source": "public-page"
+    },
+    {
+     "platform": "instagram",
+     "title": "Fidel Castro in 60 seconds",
+     "status": "blocked",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "instagram needs META_ACCESS_TOKEN from your Meta app, or Muse connector import"
+    },
+    {
+     "platform": "facebook",
+     "title": "Fidel Castro in 60 seconds",
+     "status": "blocked",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "facebook needs META_ACCESS_TOKEN from your Meta app, or Muse connector import"
+    },
+    {
+     "platform": "x",
+     "title": "Opus 5.6 cloned Anthropic style",
+     "status": "blocked",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "X needs X_BEARER_TOKEN, pay per use about $0.001 per own post read"
+    },
+    {
+     "platform": "reddit",
+     "title": "r/ClaudeAI Castro",
+     "status": "blocked",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "HTTP Error 403: Blocked"
+    },
+    {
+     "platform": "reddit",
+     "title": "r/generativeAI Castro",
+     "status": "blocked",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "HTTP Error 403: Blocked"
+    },
+    {
+     "platform": "reddit",
+     "title": "r/MotionDesign Castro",
+     "status": "blocked",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "HTTP Error 403: Blocked"
+    },
+    {
+     "platform": "reddit",
+     "title": "r/creativecoding Castro",
+     "status": "blocked",
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "source": "HTTP Error 403: Blocked"
+    }
+   ]
+  }
+ ]
+}

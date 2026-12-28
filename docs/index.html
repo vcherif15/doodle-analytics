@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset=utf-8><title>AI in doodles, traffic</title>
+<style>body{font-family:Georgia,serif;background:#E2D8CB;color:#131313;margin:40px}
+h1{font-size:44px}table{border-collapse:collapse;background:#FAF8F4;width:100%}
+td,th{padding:12px;border-bottom:2px solid #131313;text-align:left}.big{font-size:30px}</style></head>
+<body><h1>AI in doodles. Traffic, one screen.</h1><p class=big id=total>Loading</p>
+<table id=t><tr><th>Platform</th><th>Post</th><th>Views</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Source</th></tr></table>
+<p id=when></p><script>
+fetch('data.json').then(r=>r.json()).then(d=>{
+let tot=d.latest.reduce((a,r)=>a+(r.views||0),0);
+document.getElementById('total').textContent=tot.toLocaleString()+' total views tracked';
+let t=document.getElementById('t');
+for(let r of d.latest){let tr=t.insertRow();
+tr.innerHTML=`<td>${r.platform}</td><td>${r.title}</td><td>${r.views??'—'}</td><td>${r.likes??'—'}</td><td>${r.comments??'—'}</td><td>${r.shares??'—'}</td><td>${r.source}</td>`}
+document.getElementById('when').textContent='Last collect: '+(d.history.at(-1)?.ts||'never')+' UTC. Updates hourly.'})
+</script></body></html>
